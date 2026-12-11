@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sol & Fibra · Lavado de alfombras, muebles y paneles solares en Sabaneta</title>
+<meta name="description" content="Lavamos alfombras, salas, sillas y paneles solares en Sabaneta y todo el sur del Valle de Aburrá. Secado rápido, a domicilio. Cotiza por WhatsApp.">
+<meta property="og:title" content="Sol & Fibra · Sabaneta">
+<meta property="og:description" content="Alfombras como nuevas, sillas sin manchas y paneles solares que vuelven a rendir. A domicilio en Sabaneta.">
+<meta name="theme-color" content="#0c2a2b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c2a2b'/%3E%3Ccircle cx='32' cy='26' r='12' fill='%23ffb627'/%3E%3Cpath d='M10 46c7-6 13-6 22 0s15 6 22 0' stroke='%2366e0cf' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c2a2b;--deep:#0f3b3a;--aqua:#66e0cf;--sun:#ffb627;--coral:#ff6b4a;--cream:#f7f1e5;--paper:#fffaf0;--mut:#4a6463;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.09;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+h1,h2,h3,.disp{font-family:"Bricolage Grotesque",sans-serif;letter-spacing:-.035em;line-height:.95}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:auto}
+.btn{display:inline-flex;align-items:center;gap:.55em;padding:1em 1.5em;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .25s,box-shadow .25s;font-size:1rem}
+.btn:hover{transform:translateY(-3px)}
+.btn-sun{background:var(--sun);color:var(--ink);box-shadow:0 10px 30px -10px #ffb627aa}
+.btn-ghost{border:2px solid currentColor}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,backdrop-filter .3s}
+header.solid{background:#0c2a2bdd;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 0;color:var(--cream)}
+.logo{font-family:"Bricolage Grotesque";font-weight:800;font-size:1.35rem;text-decoration:none;display:flex;align-items:center;gap:.45rem}
+.logo i{width:22px;height:22px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 4px #ffb62733}
+.nav a.cta{font-weight:700;font-size:.9rem;text-decoration:none;border:1.5px solid #f7f1e566;padding:.55em 1em;border-radius:999px}
+/* hero */
+.hero{min-height:100svh;background:radial-gradient(120% 80% at 80% 10%,#1d5e57 0%,var(--ink) 55%);color:var(--cream);position:relative;overflow:hidden;display:flex;align-items:center;padding:7rem 0 4rem}
+.hero .wrap{display:grid;gap:2rem;grid-template-columns:1fr;align-items:center;position:relative;z-index:2}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.15fr .85fr}}
+.kicker{display:inline-flex;gap:.5rem;align-items:center;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--aqua);font-weight:700}
+.kicker::before{content:"";width:28px;height:2px;background:var(--aqua)}
+.hero h1{font-size:clamp(3rem,10.5vw,7.4rem);font-weight:800;margin:1rem 0 1.2rem}
+.hero h1 span{display:inline-block;opacity:0;transform:translateY(.6em) rotate(4deg);animation:in .8s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero h1 .w2{color:var(--aqua)}
+@keyframes in{to{opacity:1;transform:none}}
+.hero p.lead{font-size:clamp(1.05rem,2.2vw,1.3rem);max-width:34ch;color:#dbe9e4;opacity:0;animation:in .8s 1.1s forwards}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem;opacity:0;animation:in .8s 1.3s forwards}
+.city{position:absolute;bottom:-.18em;left:-.04em;font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(5rem,21vw,19rem);letter-spacing:-.06em;color:transparent;-webkit-text-stroke:1.5px #66e0cf33;line-height:.8;z-index:1;white-space:nowrap;pointer-events:none}
+.art{width:100%;max-width:470px;justify-self:center}
+.art .sun{transform-origin:200px 110px;animation:spin 40s linear infinite}
+.art .ray{animation:pulse 3s ease-in-out infinite}
+.art .drop{animation:fall 2.4s ease-in infinite}
+.art .drop:nth-of-type(2){animation-delay:.8s}.art .drop:nth-of-type(3){animation-delay:1.6s}
+.art .bub{animation:rise 4s ease-in infinite}.art .bub:nth-of-type(2n){animation-delay:1.3s}.art .bub:nth-of-type(3n){animation-delay:2.4s}
+.art .shine{animation:shine 3.6s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{opacity:.4}}
+@keyframes fall{0%{transform:translateY(-20px);opacity:0}20%{opacity:1}100%{transform:translateY(70px);opacity:0}}
+@keyframes rise{0%{transform:translateY(0) scale(.6);opacity:0}30%{opacity:.9}100%{transform:translateY(-90px) scale(1.1);opacity:0}}
+@keyframes shine{0%,100%{transform:translateX(-120px)}50%{transform:translateX(160px)}}
+/* marquee */
+.marq{background:var(--sun);color:var(--ink);overflow:hidden;padding:1.1rem 0;transform:rotate(-1.5deg);margin:-1.4rem -2vw 0;position:relative;z-index:3;border-block:2px solid var(--ink)}
+.marq div{display:flex;gap:2.5rem;width:max-content;animation:marq 26s linear infinite;font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(1.3rem,3.5vw,2.2rem);letter-spacing:-.02em;text-transform:uppercase}
+.marq span::after{content:"✦";margin-left:2.5rem;color:var(--coral)}
+@keyframes marq{to{transform:translateX(-50%)}}
+section{padding:clamp(4.5rem,10vw,8rem) 0}
+.sh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:2.5rem}
+.sh h2{font-size:clamp(2.4rem,7vw,5rem);font-weight:800;max-width:14ch}
+.sh p{max-width:36ch;color:var(--mut)}
+.tag{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--coral);display:block;margin-bottom:.8rem}
+/* bento */
+.bento{display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:760px){.bento{grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(210px,auto)}.b1{grid-column:span 4;grid-row:span 2}.b2,.b3{grid-column:span 2}.b4,.b5,.b6{grid-column:span 2}}
+.card{position:relative;border-radius:var(--r);padding:1.6rem;overflow:hidden;background:var(--paper);border:1.5px solid #0c2a2b18;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s;transform-style:preserve-3d;--mx:50%;--my:50%;display:flex;flex-direction:column;justify-content:space-between;min-height:210px}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--mx) var(--my),#ffffff99,transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{box-shadow:0 30px 60px -30px #0c2a2b66}.card:hover::before{opacity:1}
+.card h3{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:700;margin-top:1rem}
+.card p{color:var(--mut);font-size:.97rem;margin-top:.4rem;max-width:40ch}
+.card svg{width:64px;height:64px}
+.b1{background:linear-gradient(150deg,var(--deep),var(--ink));color:var(--cream)}.b1 p{color:#c7dcd6}.b1 h3{font-size:clamp(2.2rem,5vw,3.6rem)}
+.b1 svg{width:min(100%,320px);height:auto}
+.b3{background:var(--sun)}.b3 p{color:#3d2c00}
+.b5{background:var(--aqua)}.b5 p{color:#0c2a2b}
+.pill{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.35em .8em;border-radius:999px;background:#ff6b4a;color:#fff;align-self:flex-start}
+/* local */
+.local{background:var(--ink);color:var(--cream);position:relative;overflow:hidden}
+.local .sh p{color:#b8cec8}
+.local .grid{display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:820px){.local .grid{grid-template-columns:1.3fr 1fr 1fr}}
+.panel{border:1.5px solid #66e0cf33;border-radius:var(--r);padding:1.6rem;background:#ffffff08}
+.barrios{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.barrios span{border:1px solid #f7f1e544;border-radius:999px;padding:.4em .9em;font-size:.88rem}
+.big{font-family:"Bricolage Grotesque";font-weight:800;font-size:clamp(3rem,9vw,4.8rem);letter-spacing:-.05em;line-height:1}
+.status{display:inline-flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.25rem;margin-top:.6rem}
+.dot{width:12px;height:12px;border-radius:50%;background:#7ef29a;box-shadow:0 0 0 0 #7ef29a;animation:ping 1.8s infinite}
+.closed .dot{background:var(--coral);animation:none}
+@keyframes ping{70%{box-shadow:0 0 0 12px #7ef29a00}}
+.small{font-size:.88rem;color:#b8cec8;margin-top:.5rem}
+.skyline{position:absolute;bottom:0;left:0;width:100%;height:auto;opacity:.16;pointer-events:none}
+/* stats */
+.stats{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+@media(min-width:820px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{border-top:3px solid var(--ink);padding-top:1rem}
+.stat b{font-family:"Bricolage Grotesque";font-size:clamp(2.8rem,8vw,5rem);letter-spacing:-.05em;display:block;line-height:1}
+.stat span{color:var(--mut);font-size:.95rem}
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:1fr;counter-reset:s}
+@media(min-width:820px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--paper);border-radius:var(--r);padding:1.6rem;border:1.5px solid #0c2a2b18;counter-increment:s;position:relative}
+.step::before{content:"0" counter(s);font-family:"Bricolage Grotesque";font-weight:800;font-size:3.6rem;letter-spacing:-.05em;color:var(--sun);-webkit-text-stroke:1.5px var(--ink);display:block;line-height:1;margin-bottom:.8rem}
+.step h3{font-size:1.5rem;margin-bottom:.4rem}.step p{color:var(--mut);font-size:.95rem}
+/* reveal */
+.rv{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}
+.js .rv.on{opacity:1;transform:none}
+@supports (animation-timeline:view()){
+ .js .rv{opacity:1;transform:none;transition:none;animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+ @keyframes up{from{opacity:0;transform:translateY(50px) scale(.97)}to{opacity:1;transform:none}}
+}
+/* reviews */
+.revs{display:grid;gap:1rem;grid-template-columns:1fr}
+@media(min-width:820px){.revs{grid-template-columns:repeat(3,1fr)}}
+.rev{background:var(--paper);border-radius:var(--r);padding:1.6rem;border:1.5px solid #0c2a2b18}
+.rev .st{color:#c98200;letter-spacing:.15em}
+.rev q{display:block;font-size:1.08rem;margin:.8rem 0 1.2rem;quotes:"“" "”"}
+.rev b{display:block}.rev small{color:var(--mut)}
+.note{display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border:1px dashed var(--mut);color:var(--mut);padding:.3em .7em;border-radius:6px}
+/* prices */
+.prices{display:grid;gap:1rem;grid-template-columns:1fr;align-items:stretch}
+@media(min-width:900px){.prices{grid-template-columns:1fr 1.08fr 1fr;align-items:center}}
+.price{background:var(--paper);border-radius:var(--r);padding:2rem 1.6rem;border:1.5px solid #0c2a2b22;display:flex;flex-direction:column;gap:1rem}
+.price h3{font-size:1.7rem}
+.price .amt{font-family:"Bricolage Grotesque";font-weight:800;font-size:2.6rem;letter-spacing:-.04em;line-height:1}
+.price .amt small{font-family:Manrope;font-size:.85rem;font-weight:500;color:var(--mut);letter-spacing:0}
+.price ul{list-style:none;display:grid;gap:.5rem;font-size:.95rem}
+.price li::before{content:"✓ ";color:#0d8a78;font-weight:800}
+.price .btn{justify-content:center;margin-top:auto}
+.price.hot{background:var(--ink);color:var(--cream);padding:2.6rem 1.8rem;box-shadow:0 40px 70px -35px #0c2a2b}
+.price.hot .amt small{color:#b8cec8}.price.hot li::before{color:var(--aqua)}
+.price.hot .pill{background:var(--sun);color:var(--ink)}
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:820px}
+details{background:var(--paper);border-radius:16px;border:1.5px solid #0c2a2b18;padding:1.1rem 1.3rem}
+summary{cursor:pointer;font-weight:700;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:"Bricolage Grotesque";font-size:1.6rem;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);margin-top:.7rem}
+/* cta */
+.final{background:radial-gradient(90% 120% at 50% 0%,#ffcf5c,var(--sun) 50%,#f59e0b);text-align:center}
+.final h2{font-size:clamp(2.8rem,10vw,7rem);font-weight:800;max-width:12ch;margin:0 auto 1.5rem}
+.final p{max-width:40ch;margin:0 auto 2rem;font-size:1.1rem}
+.btn-ink{background:var(--ink);color:var(--cream)}
+footer{background:var(--ink);color:#b8cec8;padding:2.5rem 0 6rem;font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between}
+footer b{color:var(--cream)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px #0008;transition:transform .25s}
+.wa:hover{transform:scale(1.08)}
+.wa::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:wap 2s infinite}
+@keyframes wap{to{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.hero h1 span,.hero p.lead,.hero .ctas{opacity:1;transform:none}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap nav">
+ <a href="#" class="logo" aria-label="Sol & Fibra, inicio"><i></i>Sol &amp; Fibra</a>
+ <a class="cta" href="#precios">Planes</a>
+</div></header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <span class="kicker">Lavado a domicilio · Sabaneta</span>
+   <h1><span style="animation-delay:.1s">Tu</span> <span style="animation-delay:.25s">casa</span> <span class="w2" style="animation-delay:.4s">respira.</span><br><span style="animation-delay:.6s">Tu</span> <span style="animation-delay:.75s">techo</span> <em><span style="animation-delay:.9s">brilla.</span></em></h1>
+   <p class="lead">Alfombras como nuevas, salas y sillas sin manchas, y paneles solares que vuelven a producir lo que prometían. Vamos hasta tu casa.</p>
+   <div class="ctas">
+    <a class="btn btn-sun js-wa" href="https://wa.me/?text=Hola%20Sol%20%26%20Fibra%2C%20quiero%20cotizar%20un%20lavado" target="_blank" rel="noopener">
+     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg>
+     Cotizar por WhatsApp</a>
+    <a class="btn btn-ghost" href="#servicios">Ver servicios</a>
+   </div>
+  </div>
+  <svg class="art" viewBox="0 0 400 400" role="img" aria-label="Sol sobre un panel solar con gotas de agua y una alfombra con burbujas">
+   <defs>
+    <linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a6f9e"/><stop offset="1" stop-color="#123a5a"/></linearGradient>
+    <clipPath id="pc"><path d="M90 190 L330 170 L360 260 L70 285 Z"/></clipPath>
+   </defs>
+   <g class="sun"><circle cx="200" cy="110" r="46" fill="#ffb627"/>
+    <g stroke="#ffb627" stroke-width="6" stroke-linecap="round" class="ray">
+     <path d="M200 40v-18M200 198v-18M130 110h-18M288 110h-18M150 60l-12-12M262 172l-12-12M150 160l-12 12M262 48l-12 12"/></g></g>
+   <path d="M90 190 L330 170 L360 260 L70 285 Z" fill="url(#pg)" stroke="#f7f1e5" stroke-width="4"/>
+   <g stroke="#9fd3ff66" stroke-width="2"><path d="M150 185 L140 280M210 180 L205 275M270 175 L275 268M82 237 L345 214"/></g>
+   <g clip-path="url(#pc)"><rect class="shine" x="140" y="150" width="40" height="160" fill="#ffffff55" transform="skewX(-20)"/></g>
+   <path d="M215 280 l-10 50 M250 277 l12 50" stroke="#f7f1e5" stroke-width="6" stroke-linecap="round"/>
+   <g fill="#66e0cf"><path class="drop" d="M110 150c0 8-6 12-9 12s-9-4-9-12 9-18 9-18 9 10 9 18Z"/><path class="drop" d="M300 135c0 8-6 12-9 12s-9-4-9-12 9-18 9-18 9 10 9 18Z"/><path class="drop" d="M345 160c0 6-4 9-7 9s-7-3-7-9 7-14 7-14 7 8 7 14Z"/></g>
+   <g transform="translate(40 330)">
+    <rect width="320" height="46" rx="8" fill="#ff6b4a"/>
+    <path d="M14 23h292" stroke="#ffb627" stroke-width="6" stroke-dasharray="14 10"/>
+    <path d="M14 10h292M14 36h292" stroke="#f7f1e5" stroke-width="2" opacity=".6"/>
+    <g stroke="#f7f1e5" stroke-width="3"><path d="M0 6h-10M0 16h-10M0 26h-10M0 36h-10M320 6h10M320 16h10M320 26h10M320 36h10"/></g>
+    <g fill="none" stroke="#bff5ec" stroke-width="2.5"><circle class="bub" cx="60" cy="0" r="9"/><circle class="bub" cx="120" cy="-4" r="6"/><circle class="bub" cx="190" cy="0" r="11"/><circle class="bub" cx="250" cy="-2" r="7"/><circle class="bub" cx="290" cy="2" r="5"/></g>
+   </g>
+  </svg>
+ </div>
+ <div class="city" aria-hidden="true">Sabaneta</div>
+</section>
+
+<div class="marq" aria-hidden="true"><div>
+ <span>Alfombras</span><span>Tapetes</span><span>Salas</span><span>Sillas de comedor</span><span>Colchones</span><span>Paneles solares</span><span>Sillas de oficina</span><span>Interiores de carro</span>
+ <span>Alfombras</span><span>Tapetes</span><span>Salas</span><span>Sillas de comedor</span><span>Colchones</span><span>Paneles solares</span><span>Sillas de oficina</span><span>Interiores de carro</span>
+</div></div>
+
+<section id="servicios">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="tag">Lo que lavamos</span><h2>Del piso al techo.</h2></div><p>Un solo equipo para lo que pisas, lo que te sientas y lo que te da energía. Productos biodegradables y secado rápido.</p></div>
+  <div class="bento">
+   <article class="card b1 rv"><span class="pill">El más pedido</span>
+    <svg viewBox="0 0 320 140" aria-hidden="true"><rect x="10" y="30" width="300" height="90" rx="10" fill="#ff6b4a"/><path d="M30 75h260" stroke="#ffb627" stroke-width="10" stroke-dasharray="22 12"/><path d="M30 50h260M30 100h260" stroke="#f7f1e5" stroke-width="3" opacity=".6"/><rect x="10" y="30" width="130" height="90" rx="10" fill="#66e0cf" opacity=".35"/><g fill="none" stroke="#bff5ec" stroke-width="3"><circle cx="60" cy="20" r="10"/><circle cx="100" cy="10" r="6"/><circle cx="130" cy="22" r="8"/></g></svg>
+    <div><h3>Alfombras y tapetes</h3><p>Lavado profundo con inyección-extracción: sale el polvo, los ácaros y el olor a mascota. En tu casa o en nuestra planta.</p></div></article>
+   <article class="card b2 rv"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="24" width="48" height="20" rx="6" fill="#0f3b3a"/><rect x="4" y="30" width="10" height="20" rx="4" fill="#0c2a2b"/><rect x="50" y="30" width="10" height="20" rx="4" fill="#0c2a2b"/><path d="M12 50v6M52 50v6" stroke="#0c2a2b" stroke-width="4"/><circle cx="46" cy="16" r="5" fill="none" stroke="#66e0cf" stroke-width="3"/></svg>
+    <div><h3>Salas</h3><p>Tela, microfibra y cuero. Quitamos manchas de café, vino y huellitas.</p></div></article>
+   <article class="card b3 rv"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="22" width="48" height="26" rx="3" fill="#123a5a" transform="skewX(-10)"/><path d="M22 22v26M38 22v26M8 35h50" stroke="#9fd3ff" stroke-width="2"/><circle cx="52" cy="12" r="7" fill="#fff"/></svg>
+    <div><h3>Paneles solares</h3><p>Un panel sucio pierde rendimiento. Lo limpiamos con agua desmineralizada, sin rayar.</p></div></article>
+   <article class="card b4 rv"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="10" width="24" height="26" rx="5" fill="#ff6b4a"/><rect x="16" y="34" width="32" height="8" rx="3" fill="#0c2a2b"/><path d="M22 42l-4 14M42 42l4 14" stroke="#0c2a2b" stroke-width="4"/></svg>
+    <div><h3>Sillas de comedor</h3><p>Asiento y espaldar, por unidad. Listas para la próxima reunión familiar.</p></div></article>
+   <article class="card b5 rv"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="22" width="52" height="26" rx="8" fill="#fffaf0" stroke="#0c2a2b" stroke-width="3"/><path d="M14 30h36M14 40h36" stroke="#0c2a2b" stroke-width="2" stroke-dasharray="4 4"/></svg>
+    <div><h3>Colchones</h3><p>Desinfección y extracción de ácaros. Duermes mejor desde la primera noche.</p></div></article>
+   <article class="card b6 rv"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 40l6-14h32l6 14v10H10Z" fill="#0f3b3a"/><circle cx="20" cy="50" r="6" fill="#0c2a2b"/><circle cx="44" cy="50" r="6" fill="#0c2a2b"/><path d="M20 28h24" stroke="#66e0cf" stroke-width="3"/></svg>
+    <div><h3>Oficinas y carros</h3><p>Sillas de oficina, alfombra corporativa e interiores de vehículo.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="local" id="sabaneta">
+ <div class="wrap" style="position:relative;z-index:2">
+  <div class="sh rv"><div><span class="tag" style="color:var(--sun)">Hecho en Sabaneta</span><h2>El pueblo más pequeño, la casa más limpia.</h2></div><p>Somos de aquí. Llegamos rápido porque nos movemos por las mismas calles que tú, del Parque a Mayorca.</p></div>
+  <div class="grid">
+   <div class="panel rv"><b>Barrios donde vamos hoy mismo</b>
+    <div class="barrios"><span>Calle Larga</span><span>La Doctora</span><span>Aves María</span><span>Las Vegas</span><span>Prados de Sabaneta</span><span>Restrepo Naranjo</span><span>Pan de Azúcar</span><span>San José</span><span>Las Lomitas</span><span>Envigado</span><span>La Estrella</span><span>Itagüí</span></div>
+    <p class="small">Del Santuario de María Auxiliadora a cualquier unidad de la loma: sin recargo de transporte en Sabaneta.</p></div>
+   <div class="panel rv" id="clima" hidden><b>Ahora en Sabaneta</b>
+    <div class="big"><span id="temp">--</span>°</div><p id="cond">—</p>
+    <p class="small" id="tip">Buen día para secar alfombras.</p></div>
+   <div class="panel rv" id="horario"><b>Horario</b>
+    <div class="status" id="st"><i class="dot"></i><span id="stt">Calculando…</span></div>
+    <p class="small">Lunes a sábado · 7:00 a. m. – 6:00 p. m.<br>Hora de Sabaneta: <span id="hora">--:--</span></p></div>
+  </div>
+ </div>
+ <svg class="skyline" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true"><path fill="#66e0cf" d="M0 160V110l90-30 80 20 120-60 90 40 70-30 90 45 60-20V40h12V20h6v20h12v45l80-25 110 50 90-35 100 40 110-50 90 30v120Z"/></svg>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="sh rv"><div><span class="tag">En números</span><h2>Lo que ya dejamos brillando.</h2></div></div>
+  <div class="stats">
+   <div class="stat rv"><b data-n="2400" data-p="+">0</b><span>hogares atendidos</span></div>
+   <div class="stat rv"><b data-n="8" data-p="">0</b><span>años lavando en el sur del Valle</span></div>
+   <div class="stat rv"><b data-n="4.9" data-p="" data-d="1">0</b><span>de calificación promedio</span></div>
+   <div class="stat rv"><b data-n="1300" data-p="+">0</b><span>paneles solares limpiados</span></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="tag">Cómo funciona</span><h2>Cuatro pasos. Cero enredos.</h2></div></div>
+  <div class="steps">
+   <div class="step rv"><h3>Escríbenos</h3><p>Mándanos una foto por WhatsApp de la alfombra, la sala o el techo.</p></div>
+   <div class="step rv"><h3>Cotización clara</h3><p>Te damos el precio cerrado en minutos. Sin sorpresas al final.</p></div>
+   <div class="step rv"><h3>Vamos a tu casa</h3><p>Llegamos con equipo propio, protegemos pisos y paredes.</p></div>
+   <div class="step rv"><h3>Listo para usar</h3><p>Secado rápido: la sala lista en 4–6 horas, el panel rindiendo ese mismo día.</p></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="tag">Lo que dicen</span><h2>Vecinos contentos.</h2></div><span class="note">Reseñas de ejemplo</span></div>
+  <div class="revs">
+   <div class="rev rv"><div class="st">★★★★★</div><q>La alfombra de la sala tenía años de perro y café. Quedó con el color original, de verdad.</q><b>Natalia Restrepo</b><small>Aves María</small></div>
+   <div class="rev rv"><div class="st">★★★★★</div><q>Limpiaron los 12 paneles de la casa y la app del inversor marcó más producción esa misma tarde.</q><b>Andrés Gaviria</b><small>Pan de Azúcar</small></div>
+   <div class="rev rv"><div class="st">★★★★★</div><q>Lavaron las 6 sillas del comedor y la sala en una mañana. Puntuales y muy cuidadosos.</q><b>Luz Marina Ochoa</b><small>Calle Larga</small></div>
+  </div>
+ </div>
+</section>
+
+<section id="precios" style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="tag">Planes</span><h2>Precios claros.</h2></div><p>Valores de referencia en pesos colombianos. El precio final se confirma con una foto por WhatsApp.</p></div>
+  <div class="prices">
+   <div class="price rv"><h3>Sala fresca</h3><div class="amt">$139.000 <small>COP</small></div>
+    <ul><li>Sala de 3 + 2 puestos</li><li>Desmanchado y desodorizado</li><li>Secado en 4–6 horas</li></ul>
+    <a class="btn btn-ghost js-wa" data-plan="Sala fresca" href="https://wa.me/?text=Hola%20Sol%20%26%20Fibra%2C%20quiero%20el%20plan%20Sala%20fresca" target="_blank" rel="noopener">Pedir este</a></div>
+   <div class="price hot rv"><span class="pill">Más elegido</span><h3>Casa completa</h3><div class="amt">$289.000 <small>COP</small></div>
+    <ul><li>Sala de 3 + 2 puestos</li><li>6 sillas de comedor</li><li>Alfombra hasta 6 m²</li><li>Protector antimanchas de regalo</li></ul>
+    <a class="btn btn-sun js-wa" data-plan="Casa completa" href="https://wa.me/?text=Hola%20Sol%20%26%20Fibra%2C%20quiero%20el%20plan%20Casa%20completa" target="_blank" rel="noopener">Pedir este</a></div>
+   <div class="price rv"><h3>Techo solar</h3><div class="amt">$14.000 <small>COP por panel</small></div>
+    <ul><li>Desde 8 paneles</li><li>Agua desmineralizada, sin químicos</li><li>Reporte con fotos antes y después</li></ul>
+    <a class="btn btn-ghost js-wa" data-plan="Techo solar" href="https://wa.me/?text=Hola%20Sol%20%26%20Fibra%2C%20quiero%20el%20plan%20Techo%20solar" target="_blank" rel="noopener">Pedir este</a></div>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:0">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="tag">Preguntas</span><h2>Lo que siempre nos preguntan.</h2></div></div>
+  <div class="faq">
+   <details class="rv"><summary>¿Cuánto tarda en secar la sala?</summary><p>Entre 4 y 6 horas con buena ventilación. Usamos extracción de alta potencia, así que la tela queda apenas húmeda.</p></details>
+   <details class="rv"><summary>¿Los productos son seguros para niños y mascotas?</summary><p>Sí. Trabajamos con productos biodegradables y enjuagamos bien para no dejar residuos.</p></details>
+   <details class="rv"><summary>¿Cada cuánto debo limpiar mis paneles solares?</summary><p>En el Valle de Aburrá recomendamos cada 3 a 6 meses: el polvo y el hollín de la ciudad bajan la producción.</p></details>
+   <details class="rv"><summary>¿Se llevan la alfombra o la lavan en casa?</summary><p>Las dos. Las alfombras grandes o muy delicadas van a planta y te las devolvemos en 3 días hábiles.</p></details>
+   <details class="rv"><summary>¿Atienden fuera de Sabaneta?</summary><p>Sí: Envigado, La Estrella, Itagüí y el sur de Medellín. Pregúntanos por el transporte.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap rv">
+  <span class="tag" style="color:var(--ink)">Este fin de semana</span>
+  <h2>Que tu casa se sienta nueva.</h2>
+  <p>Mándanos una foto y en minutos tienes tu precio. Agenda hoy y te visitamos esta semana en Sabaneta.</p>
+  <a class="btn btn-ink js-wa" href="https://wa.me/?text=Hola%20Sol%20%26%20Fibra%2C%20quiero%20agendar%20un%20lavado" target="_blank" rel="noopener">Agendar por WhatsApp</a>
+ </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+ <div><b>Sol &amp; Fibra</b> · Lavado de alfombras, muebles y paneles solares · Sabaneta, Antioquia</div>
+ <div>Página creada en vivo por un CEO de Qbyk AIMA</div>
+</div></footer>
+
+<a class="wa" href="https://wa.me/?text=Hola%20Sol%20%26%20Fibra%2C%20quiero%20cotizar%20un%20lavado" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+ <svg width="32" height="32" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.4Z"/></svg></a>
+
+<script>
+document.documentElement.classList.add('js');
+const hd=document.getElementById('hd');
+addEventListener('scroll',()=>hd.classList.toggle('solid',scrollY>40),{passive:true});
+// tilt + glow
+document.querySelectorAll('.card').forEach(c=>{
+ c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+  c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)c.style.transform=`perspective(800px) rotateX(${(.5-y)*8}deg) rotateY(${(x-.5)*8}deg)`});
+ c.addEventListener('pointerleave',()=>c.style.transform='');
+});
+// reveal fallback
+if(!CSS.supports('animation-timeline:view()')){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+}
+// counters
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);
+ const el=e.target,n=+el.dataset.n,d=+(el.dataset.d||0),p=el.dataset.p||'',t0=performance.now();
+ const f=t=>{const k=Math.min((t-t0)/1600,1),v=n*(1-Math.pow(1-k,3));el.textContent=p+v.toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(el=>co.observe(el));
+// abierto/cerrado (hora de Sabaneta)
+function hora(){const parts=new Intl.DateTimeFormat('es-CO',{timeZone:'America/Bogota',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+ const g=t=>parts.find(p=>p.type===t)?.value,h=+g('hour')%24,m=+g('minute'),wd=new Intl.DateTimeFormat('en-US',{timeZone:'America/Bogota',weekday:'short'}).format(new Date());
+ const open=wd!=='Sun'&&(h*60+m)>=420&&(h*60+m)<1080;
+ document.getElementById('hora').textContent=String(h).padStart(2,'0')+':'+String(m).padStart(2,'0');
+ document.getElementById('stt').textContent=open?'Abierto ahora':'Cerrado · escríbenos y te respondemos al abrir';
+ document.getElementById('st').classList.toggle('closed',!open)}
+hora();setInterval(hora,30000);
+// clima en vivo
+const W={0:'Despejado',1:'Mayormente despejado',2:'Parcialmente nublado',3:'Nublado',45:'Neblina',48:'Neblina',51:'Llovizna',53:'Llovizna',55:'Llovizna',61:'Lluvia ligera',63:'Lluvia',65:'Lluvia fuerte',80:'Aguacero',81:'Aguacero',82:'Aguacero fuerte',95:'Tormenta',96:'Tormenta',99:'Tormenta'};
+fetch('https://api.open-meteo.com/v1/forecast?latitude=6.1515&longitude=-75.6166&current=temperature_2m,weather_code&timezone=auto')
+ .then(r=>r.ok?r.json():Promise.reject()).then(d=>{const c=d.current;if(!c||c.temperature_2m==null)return;
+  document.getElementById('temp').textContent=Math.round(c.temperature_2m);
+  const w=c.weather_code;document.getElementById('cond').textContent=W[w]||'Clima variable';
+  document.getElementById('tip').textContent=w<=2?'Sol pleno: tus paneles deberían estar a tope. ¿Lo están?':w>=51?'Día de lluvia: lavamos en planta y te la devolvemos seca.':'Buen día para lavar la sala: seca rápido con esta brisa.';
+  document.getElementById('clima').hidden=false}).catch(()=>{});
+</script>
+</body>
+</html>
